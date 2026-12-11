@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Exercícios de JavaScript organizados com arquitetura MVC.">
+  <title>Atividades JavaScript | MVC</title><link rel="stylesheet" href="styles.css">
+  <script type="module" src="src/controllers/atividadeController.js"></script>
+</head>
+<body>
+  <header class="topo"><div class="container"><p class="eyebrow">JavaScript básico</p><h1>Atividades interativas</h1><p>Exercícios organizados em Model, View e Controller.</p></div></header>
+  <main class="container layout">
+    <nav class="menu" aria-label="Lista de atividades">
+      <h2>Exercícios</h2>
+      <a href="#soma" data-atividade="soma">Soma</a><a href="#tabuada" data-atividade="tabuada">Tabuada</a>
+      <a href="#voto" data-atividade="voto">Verificar voto</a><a href="#notas" data-atividade="notas">Média e notas</a>
+      <a href="#login" data-atividade="login">Login</a><a href="#cliques" data-atividade="cliques">Contador de cliques</a>
+      <a href="#eventos" data-atividade="eventos">Evento de clique</a>
+      <p class="legado">Os exercícios originais continuam disponíveis nos arquivos HTML da raiz.</p>
+    </nav>
+    <section id="atividade" aria-live="polite"></section>
+  </main>
+  <footer class="container rodape">Projeto didático — JavaScript com módulos ES.</footer>
+</body>
+</html>
